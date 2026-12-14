@@ -11,12 +11,14 @@
   "permissions": [
     "storage",
     "activeTab",
-    "scripting",
-    "tabs",
     "offscreen"
   ],
   "host_permissions": [
-    "<all_urls>"
+    "https://api.datamuse.com/*",
+    "https://api.dictionaryapi.dev/*",
+    "https://huggingface.co/*",
+    "https://*.huggingface.co/*",
+    "https://*.hf.co/*"
   ],
   "content_security_policy": {
     "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
